@@ -1,0 +1,42 @@
+{
+  "name": "knip-plugin-ember-unused-components",
+  "version": "1.0.0",
+  "description": "Knip plugin for ember-unused-components — helps knip understand Ember component entry points and config files",
+  "main": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./config-helper": "./src/config-helper.js"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test tests/**/*.test.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "knip",
+    "knip-plugin",
+    "ember",
+    "ember-unused-components",
+    "unused",
+    "components",
+    "static-analysis"
+  ],
+  "license": "MIT",
+  "author": "Jack Howard",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JackHowa/knip-plugin-ember-unused-components.git"
+  },
+  "devDependencies": {
+    "knip": "^5",
+    "typescript": "^5.4"
+  },
+  "peerDependencies": {
+    "knip": ">=5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
